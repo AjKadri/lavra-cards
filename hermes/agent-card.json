@@ -1,6 +1,6 @@
 {
-  "name": "Lavra Hermes (VPS monitor, public profile)",
-  "description": "A server-monitoring agent operated by its owner. This is its public profile, registered on Concordium testnet.",
+  "name": "Lavra Hermes (public profile)",
+  "description": "Public identity of its owner's Hermes agent, which monitors their server. This profile's build (file hashes and model) is sealed on chain, so others can see when it changes.",
   "url": "https://ajkadri.github.io/lavra-cards/hermes/agent-card.json",
   "version": "1.0.0",
   "defaultInputModes": [
@@ -40,6 +40,17 @@
             "mcp": "https://agent-registry-mcp.concordium.com/mcp",
             "docs": "https://docs.concordium.com/en/mainnet/technical-reference/agent-registry/concordium-badge.html"
           }
+        }
+      },
+      {
+        "uri": "https://lavra.ajkadri.dev/ext/agent-build/v1",
+        "description": "Declared build of this agent: SHA-256 hashes of its build files and its model name",
+        "required": false,
+        "params": {
+          "manifestSha256": "3d47391c9272f75d4d925cb24a38485d5b3724ea04d6d0238f6ef95310ef659d",
+          "manifest": "https://ajkadri.github.io/lavra-cards/hermes/manifests/3d47391c9272f75d4d925cb24a38485d5b3724ea04d6d0238f6ef95310ef659d.json",
+          "sealedAt": "2026-12-08T16:24:15.342Z",
+          "model": "anthropic/claude-sonnet-5.5"
         }
       }
     ]

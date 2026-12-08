@@ -1,0 +1,1 @@
+{"agent":{"network":"testnet","tokenId":1570},"fileSha256":["289edc9be2843d20c59a4891454b34a69d636fcfbbd9c802cafc97e835834a0b","ed4d447acc3c104781d4717b7c87841121bdf373ea68e6dc598e8238001a682c"],"model":"anthropic/claude-sonnet-5.5","type":"agent-build/v1"}
