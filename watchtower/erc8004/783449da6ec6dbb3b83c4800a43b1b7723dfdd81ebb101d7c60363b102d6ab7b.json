@@ -1,0 +1,20 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "Watchtower",
+  "description": "Investigates a configured Base protocol upgrade at the exact block it happened and returns deterministic evidence with a browser-verifiable receipt. Read-only; it never declares an upgrade safe.",
+  "endpoints": [
+    {
+      "name": "web",
+      "endpoint": "https://watchtower.ajkadri.dev/"
+    },
+    {
+      "name": "docs",
+      "endpoint": "https://watchtower.ajkadri.dev/docs"
+    },
+    {
+      "name": "source",
+      "endpoint": "https://github.com/AjKadri/watchtower-agent"
+    }
+  ],
+  "supportedTrust": []
+}
